@@ -133,7 +133,7 @@ local HumanoidRootPart = Character:WaitForChild("HumanoidRootPart")
 -- Create the window
 local Window = Rayfield:CreateWindow({
     Name = "Adopt Me | Autofarm Gingerbread",
-    LoadingTitle = "Dyy Hub Scripts",
+    LoadingTitle = "Winter Update ❄️",
     LoadingSubtitle = "made by Dyy",
     ConfigurationSaving = {
         Enabled = true,
